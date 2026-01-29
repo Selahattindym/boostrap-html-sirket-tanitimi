@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Navbar Alt Menü Mantığı</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+        background-color: white;
+    }
+            .carousel-item img {
+            height: 350px;        /* sen ayarlarsın */
+            object-fit: cover;   /* taşanı kırp, oranı bozma */
+        }
+
+    .orta {
+        text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Burası Menü Bölümü Nav-->
+<nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb" class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" style="color:red;" href="#"><b>Hattin</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Hakkımızda</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Hizmetlerimiz
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Sunucu Hizmetleri</a></li>
+            <li><a class="dropdown-item" href="#">SEO Hizmetleri</a></li>
+            <li><a class="dropdown-item" href="#">Yazılım Hizmetleri</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Müşteri Hizmetleri ♥</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-disabled="true">Gerçek Hizmet Gerçek Kalite!</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Resimle Sitede Gezme Carousel-->
+
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="dene2.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="dene1.jpg" class="d-block w-100">
+        </div>
+    </div>
+</div>
+
+  <!-- 👇 BUTONLAR TAM BURAYA -->
+
+  <div class="carousel-inner">
+    ...
+  </div>
+
+  <!-- BUTONLAR BURADA -->
+  <button class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<hr>
+
+<!-- İçerik Tanımı-->
+
+<div class="container">
+<h1 class="orta" >Hizmet İçin Varız! </h1>
+<p class="orta">2025 Yılından beri çalışan ve durmak bilmeyen ekibimiz ile her alanda büyüyor ve üretiyoruz! Sizlerde işlerinizi,projelerinizi daha geniş 
+    hale getirmek için bize ulaşabilirsiniz!
+</p>
+
+</div>
+
+<!-- Kart Yapısı Ekleme-->
+
+<div class="container">
+    <div class="row">
+
+        <div class="col-4">
+        <div class="card shadow-lg">
+        <img src="dene.jpg" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">Sunucu 1</h5>
+            <p class="card-text">Hizmetlerimiz Çok Uygun!</p>
+            <a href="https://google.com" class="btn btn-primary">Tıkla!</a>
+        </div>
+        </div>
+        </div>
+
+        <div class="col-4">
+            <div class="card shadow-lg">
+                <img src="dene.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="class-title">Sunucu 2</h5>
+                    <p class="card-text">Hizmetlerimiz Çok Harika!</p>
+                    <a href="https://google.com" class="btn btn-primary">Satın Al</a>
+                </div>
+            </div>
+        </div>
+
+                <div class="col-4">
+            <div class="card shadow-lg">
+                <img src="dene.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="class-title">Sunucu 3</h5>
+                    <p class="card-text">Hizmetlerimiz Çok Mütiş!</p>
+                    <a href="https://google.com" class="btn btn-primary">Satın Al</a>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    <div class="alert alert-primary" role="alert">
+ En İyi Sunucu Hizmetleri İçin Bizi Tercih Edebilirsiniz!
+</div>
+
+
+
+<!-- İletişim Bölümü -->
+<div class="container mt-4">
+  <div class="card shadow-lg">
+
+    <!-- Kartın içi -->
+    <div class="card-body">
+
+      <!-- Başlık -->
+      <h5 class="card-title">İletişim Bölümü</h5>
+
+      <!-- Form -->
+      <form>
+
+        <div class="mb-3">
+          <label class="form-label">Eposta Adresi</label>
+          <input type="email" class="form-control" placeholder="name@example.com">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Talebiniz:</label>
+          <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <button class="btn btn-success w-100">Gönder</button>
+
+      </form>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+</body>
+</html>
